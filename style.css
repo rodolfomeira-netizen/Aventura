@@ -1,0 +1,171 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle, #1b1b2f, #0f0f1a);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* CONTAINER PRINCIPAL */
+.game {
+  text-align: center;
+  background: rgba(22, 36, 71, 0.95);
+  padding: 25px;
+  border-radius: 16px;
+  width: 420px;
+  box-shadow: 0 0 25px black;
+  animation: fadeIn 0.8s ease;
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* BOTÕES */
+button {
+  margin: 8px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+/* ESCOLHAS */
+.choices button {
+  background: #e43f5a;
+  color: white;
+}
+
+.choices button:hover {
+  background: #ff6b81;
+  transform: scale(1.05);
+}
+
+/* REINICIAR */
+.restart {
+  background: #21e6c1;
+  margin-top: 15px;
+}
+
+.restart:hover {
+  background: #52f5d3;
+  transform: scale(1.05);
+}
+
+/* STATUS (HUD) */
+.status {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #0f1a3a;
+  border-radius: 10px;
+}
+
+/* HISTÓRIA */
+.story-box {
+  background: #0f1a3a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  min-height: 60px;
+}
+
+/* MONSTRO */
+.monster {
+  font-size: 55px;
+  margin: 10px 0;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* INVENTÁRIO */
+.inventory {
+  margin-top: 15px;
+  background: #0f1a3a;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.inventory h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+}
+
+.inventory ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.inventory li {
+  font-size: 13px;
+  padding: 3px 0;
+}
+
+/* MAPA */
+.map {
+  margin-top: 15px;
+  background: #0f1a3a;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 13px;
+}
+
+/* LOG */
+.log {
+  margin-top: 15px;
+  background: #0f1a3a;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  text-align: left;
+  max-height: 80px;
+  overflow-y: auto;
+}
+
+/* AÇÕES EXTRAS */
+.actions {
+  margin-top: 10px;
+}
+
+.actions button {
+  background: #3a86ff;
+  color: white;
+}
+
+.actions button:hover {
+  background: #5aa2ff;
+  transform: scale(1.05);
+}
+
+/* TÍTULO */
+h1 {
+  margin: 0;
+  color: #ffcc00;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}

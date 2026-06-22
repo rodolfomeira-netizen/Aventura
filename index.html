@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Caçadores de Trolls</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="game">
+
+    <header>
+      <h1>🛡️ Caçadores de Trolls</h1>
+      <p class="subtitle">Aventura na Floresta Sombria</p>
+    </header>
+
+    <!-- STATUS DO JOGADOR -->
+    <section class="status">
+      <div>❤️ Vida: <span id="hp">100</span></div>
+      <div>⚔️ Ataque: <span id="atk">10</span></div>
+      <div>🛡️ Defesa: <span id="def">5</span></div>
+      <div>💰 Ouro: <span id="gold">0</span></div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="story-box">
+      <p id="story">
+        Você entra na floresta escura. Um troll aparece entre as árvores...
+      </p>
+    </section>
+
+    <!-- IMAGEM / DECORAÇÃO -->
+    <div class="monster">
+      🧌
+    </div>
+
+    <!-- ESCOLHAS PRINCIPAIS -->
+    <section class="choices">
+
+      <button onclick="choice(1)">⚔️ Atacar com espada</button>
+      <button onclick="choice(2)">🏃 Fugir para a caverna</button>
+
+      <button onclick="choice(3)">🧙 Usar magia</button>
+      <button onclick="choice(4)">🛡️ Defender</button>
+
+    </section>
+
+    <!-- INVENTÁRIO -->
+    <section class="inventory">
+      <h3>🎒 Inventário</h3>
+      <ul>
+        <li>🗡️ Espada enferrujada</li>
+        <li>🧪 Poção de vida</li>
+        <li>🍞 Pão velho</li>
+      </ul>
+    </section>
+
+    <!-- MAPA -->
+    <section class="map">
+      <h3>🗺️ Mapa</h3>
+      <div class="map-grid">
+        <div>🌲 Floresta</div>
+        <div>⛰️ Montanha</div>
+        <div>🕳️ Caverna</div>
+        <div>🏚️ Ruínas</div>
+      </div>
+    </section>
+
+    <!-- LOG DE AVENTURA -->
+    <section class="log">
+      <h3>📜 Log de Aventura</h3>
+      <div id="logText">
+        Você iniciou sua jornada...
+      </div>
+    </section>
+
+    <!-- AÇÕES EXTRAS -->
+    <section class="actions">
+
+      <button onclick="rest()">😴 Descansar</button>
+      <button onclick="search()">🔍 Explorar</button>
+      <button onclick="usePotion()">🧪 Usar poção</button>
+
+    </section>
+
+    <!-- BOTÃO REINICIAR -->
+    <footer>
+      <button class="restart" onclick="restart()">🔄 Recomeçar</button>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
